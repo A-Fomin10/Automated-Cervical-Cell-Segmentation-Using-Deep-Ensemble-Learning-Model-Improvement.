@@ -10,8 +10,11 @@ _________________________________________________________________
 Cx22 Dataset: https://github.com/LGQ330/Cx22
 ____________________________________________________________________________________________________
 The main paper and the original code Repo based on which we did our work can be found by these links:
+________________________________________________________________________________________________
 Automated cervical cell segmentation using deep ensemble learning PAPER: https://pmc.ncbi.nlm.nih.gov/articles/PMC10514950/
+______________________________________________________________________________________
 Cervical cell segmentation CODE: https://github.com/linchundan88/cervical_cell_sem_seg
+__________________________________________________________________________________________
 This work was done only for study and research purposes in class. The link to the other group members' code can be found here:
 https://github.com/ManishBastola/cx22-ensemble-segmentation
 
