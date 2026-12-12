@@ -6,12 +6,14 @@ The initial goal of this project was to recreate the work of Ji et al., based on
 Cx-22 Dataset. For the purpose of showing the code and the results of our work
 it was decided to remove all the folders related to Cx-22 Dataset, but you can find it
 and detailed instructions on how to install it using the following link:
-Cx22 Dataset
+_________________________________________________________________
+Cx22 Dataset: https://github.com/LGQ330/Cx22
+____________________________________________________________________________________________________
 The main paper and the original code Repo based on which we did our work can be found by these links:
-Automated cervical cell segmentation using deep ensemble learning
-Cervical cell segmentation - Original code
-This work was done only for study and research purposes in class.
-
+Automated cervical cell segmentation using deep ensemble learning PAPER: https://pmc.ncbi.nlm.nih.gov/articles/PMC10514950/
+Cervical cell segmentation CODE: https://github.com/linchundan88/cervical_cell_sem_seg
+This work was done only for study and research purposes in class. The link to the other group members' code can be found here:
+https://github.com/ManishBastola/cx22-ensemble-segmentation
 
 cervical_cell_sem_seg-master
 	datafiles
